@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MarkItDown
+GenericName=Document to Markdown Converter
+GenericName[fr]=Convertisseur de documents en Markdown
+Comment=Convert PDF, Office, HTML, EPUB, and images (OCR) to Markdown
+Comment[fr]=Convertit vos documents (PDF, Office, HTML, EPUB, images OCR) en Markdown
+Exec=/usr/bin/markitdown-gui
+Icon=markitdown-gui
+Terminal=false
+Categories=Office;Utility;
+Keywords=markdown;pdf;docx;xlsx;pptx;ocr;converter;
+StartupNotify=true
+StartupWMClass=markitdown-gui

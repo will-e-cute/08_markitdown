@@ -1,0 +1,27 @@
+[package]
+name = "markitdown-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+walkdir.workspace = true
+dunce.workspace = true
+rayon.workspace = true
+crossbeam-channel.workspace = true
+which.workspace = true
+unpdf.workspace = true
+undoc.workspace = true
+htmd.workspace = true
+csv.workspace = true
+epub.workspace = true
+zip.workspace = true
+image.workspace = true
+kamadak-exif.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
